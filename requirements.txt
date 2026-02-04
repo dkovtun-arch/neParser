@@ -1,0 +1,5 @@
+pandas>=1.5.0
+gspread>=5.10.0
+gspread-dataframe>=3.3.0
+google-auth-oauthlib>=1.0.0
+PyYAML>=6.0
